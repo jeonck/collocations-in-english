@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Collocations Learning App</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header>
+        <h1>English Collocations</h1>
+        <nav>
+            <button id="learn-tab" class="nav-btn active">Learn</button>
+            <button id="practice-tab" class="nav-btn">Practice</button>
+            <button id="progress-tab" class="nav-btn">Progress</button>
+        </nav>
+    </header>
+
+    <main>
+        <div id="search-section">
+            <input type="text" id="search-input" placeholder="Search collocations...">
+            <select id="category-filter">
+                <option value="all">All Categories</option>
+                <option value="verb-noun">Verb + Noun</option>
+                <option value="adjective-noun">Adjective + Noun</option>
+                <option value="noun-noun">Noun + Noun</option>
+                <option value="verb-preposition">Verb + Preposition</option>
+            </select>
+        </div>
+
+        <div id="learn-section" class="tab-content active">
+            <h2>Learn Collocations</h2>
+            <div id="collocation-cards"></div>
+            <div id="pagination">
+                <button id="prev-btn" disabled>Previous</button>
+                <span id="page-info">Page 1 of 1</span>
+                <button id="next-btn">Next</button>
+            </div>
+        </div>
+
+        <div id="practice-section" class="tab-content">
+            <h2>Fill in the Blanks Practice</h2>
+            <div id="practice-container">
+                <div id="fill-blank-section">
+                    <div id="sentence-display">
+                        <p id="sentence-text">Complete the sentence with the correct word:</p>
+                        <div id="sentence-with-blank"></div>
+                    </div>
+                    <div id="answer-section">
+                        <input type="text" id="answer-input" placeholder="Type your answer here..." autocomplete="off">
+                        <button id="check-answer-btn">Check Answer</button>
+                        <button id="show-hint-btn">Show Hint</button>
+                    </div>
+                    <div id="feedback-section">
+                        <p id="feedback-text"></p>
+                        <div id="correct-answer" style="display: none;"></div>
+                        <p id="explanation" style="display: none;"></p>
+                    </div>
+                </div>
+                <div id="practice-results">
+                    <p id="score-display">Score: 0/0</p>
+                    <button id="start-practice-btn">Start Practice</button>
+                    <button id="next-question-btn" style="display: none;">Next Question</button>
+                    <button id="retry-question-btn" style="display: none;">Try Again</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="progress-section" class="tab-content">
+            <h2>Your Progress</h2>
+            <div id="progress-stats">
+                <div class="stat-card">
+                    <h3>Learned</h3>
+                    <p id="learned-count">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Quiz Score</h3>
+                    <p id="quiz-accuracy">0%</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Practiced</h3>
+                    <p id="total-practiced">0</p>
+                </div>
+            </div>
+            <button id="reset-progress-btn">Reset Progress</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 English Collocations Learning App</p>
+    </footer>
+
+    <script src="scripts/app.js"></script>
+</body>
+</html>

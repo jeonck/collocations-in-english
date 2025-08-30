@@ -1,0 +1,53 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2025-08-30",
+  "totalCollocations": 77,
+  "categories": [
+    {
+      "id": "verb-noun",
+      "name": "Verb + Noun",
+      "description": "Combinations of verbs with nouns",
+      "file": "verb-noun.json",
+      "count": 24,
+      "examples": ["make a decision", "take a break", "do homework"]
+    },
+    {
+      "id": "adjective-noun", 
+      "name": "Adjective + Noun",
+      "description": "Combinations of adjectives with nouns",
+      "file": "adjective-noun.json",
+      "count": 20,
+      "examples": ["heavy rain", "strong coffee", "bright idea"]
+    },
+    {
+      "id": "noun-noun",
+      "name": "Noun + Noun", 
+      "description": "Combinations of two nouns",
+      "file": "noun-noun.json",
+      "count": 16,
+      "examples": ["traffic jam", "coffee shop", "bus stop"]
+    },
+    {
+      "id": "verb-preposition",
+      "name": "Verb + Preposition",
+      "description": "Combinations of verbs with prepositions", 
+      "file": "verb-preposition.json",
+      "count": 17,
+      "examples": ["depend on", "worry about", "listen to"]
+    }
+  ],
+  "difficultyLevels": ["easy", "medium", "hard"],
+  "targetCounts": {
+    "total": 200,
+    "perCategory": 50,
+    "difficultyDistribution": {
+      "easy": 60,
+      "medium": 30, 
+      "hard": 10
+    }
+  },
+  "dataSchema": {
+    "required": ["id", "type", "phrase", "sentence", "answer", "hint", "meaning", "example", "difficulty"],
+    "optional": ["alternatives", "audio", "level", "tags"]
+  }
+}
